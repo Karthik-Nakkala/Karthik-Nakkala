@@ -29,38 +29,17 @@ Full-Stack Software Engineer & B.S. Data Science student at **IIT Madras** (2024
 
 ---
 
-### 🦊 Live GitLab Activity
-[![Karthik's GitLab Stats](https://vercel.app)](https://gitlab.com)
+### 🦊 GitLab Activity
+All of my production code at **Yugam** is actively maintained on GitLab under **[@Karthik-Nakkala](https://gitlab.com/Karthik-Nakkala)**.
+* **GitLab Profile:** [gitlab.com/Karthik-Nakkala](https://gitlab.com/Karthik-Nakkala)
+* **Primary Production Repository:** `yugam-crm-vajra` *(Private Organization Repository — Full-Stack Admissions CRM & AI Workflows)*
 
 ---
 
 ### 🛠️ Technical Stack
 
-**Languages:**
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![Java](https://shields.io)
-![Python](https://shields.io)
-
-**Frontend:**
-![React](https://shields.io)
-![Redux](https://shields.io)
-![Vue.js](https://shields.io)
-![Nuxt.js](https://shields.io)
-![Tailwind CSS](https://shields.io)
-
-**Backend & Databases:**
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![NestJS](https://shields.io)
-![MongoDB](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Redis](https://shields.io)
-![Socket.io](https://shields.io)
-
-**DevOps, Cloud & Tools:**
-![Docker](https://shields.io)
-![DigitalOcean](https://shields.io)
-![Git](https://shields.io)
-![GitLab](https://shields.io)
-![GitHub](https://shields.io)
+* **Languages:** `JavaScript (ES6+)` • `TypeScript` • `Java` • `Python` • `SQL`
+* **Frontend:** `React.js` • `Redux Toolkit` • `Vue.js 3` • `Nuxt.js` • `Tailwind CSS`
+* **Backend & Real-Time:** `Node.js` • `Express.js` • `NestJS` • `WebSockets (Socket.IO)` • `BullMQ`
+* **Databases & Caching:** `MongoDB` • `PostgreSQL` • `Redis`
+* **DevOps, Cloud & AI:** `Docker` • `DigitalOcean` • `Git` • `GitLab CI/CD` • `GitHub Actions` • `Sarvam AI` • `RAG / LLMs`
