@@ -9,7 +9,7 @@ Full-Stack Software Engineer & B.S. Data Science student at **IIT Madras** (2024
 ### 🏢 Production Engineering Experience (GitLab & Private Repos)
 
 #### **Software Development Engineer Intern — Yugam** *(Sep 2026 – Present | Onsite, Kanpur)*
-*Active production development hosted on GitLab ([@Karthik-Nakkala](https://gitlab.com)).*
+*Active production development hosted on GitLab ([@Karthik-Nakkala](https://gitlab.com/Karthik-Nakkala)).*
 * **Lead-Nurturing Architecture:** Own the lead-nurturing module of a multi-school admissions CRM (`React`, `NestJS`, `Express.js`, `MongoDB`, `Redis`, `Docker`, `DigitalOcean`), actively managing **500+ leads** and architected to scale to **10K+ in 6 months**.
 * **AI WhatsApp Agent (RAG):** Built an automated WhatsApp Business API nurturing system using Meta-approved templates and a **RAG-based LLM agent** that answers lead queries from school knowledge bases and DigitalOcean media within the 24-hour window.
 * **Voice & Ad Pipelines:** Engineered intent-based lead routing, automated **Meta Lead Ads → CRM** sync via Google Sheets API, and **Vajra Dialer** call-recording ingestion with **Sarvam AI** speech-to-text for personalized WhatsApp follow-ups.
