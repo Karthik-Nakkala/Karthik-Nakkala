@@ -2,7 +2,7 @@
 
 Full-Stack Software Engineer & B.S. Data Science student at **IIT Madras** (2024–2028). I build scalable web applications, real-time systems, and AI-powered workflows across **GitHub** and **GitLab**.
 
-🌐 **Portfolio:** [karthiknakkalaportfolio.netlify.app](https://netlify.app) | 🦊 **GitLab:** [@Karthik-Nakkala](https://gitlab.com) | 📧 **Email:** karthiknakkala15@gmail.com
+🌐 **Portfolio:** [karthiknakkalaportfolio.netlify.app](https://netlify.app) | 🦊 **GitLab:** [@Karthik-Nakkala](https://gitlab.com/Karthik-Nakkala) | 📧 **Email:** karthiknakkala15@gmail.com
 
 ---
 
